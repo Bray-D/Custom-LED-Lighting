@@ -6,7 +6,7 @@ If anyone reads this, thank you for looking at my projects. I make them for nich
 let me learn new things and improve my electronics skills.
 
 # Purpose
-The purpose of this project was to upgrade a lamp I bought online. The lamp only came with white LEDs.
+The purpose of this project was to upgrade a [lamp](IMG_0979.JPG) I bought online. The lamp only came with white LEDs.
 I preferred customizable LEDs, so I made this project. It uses an MCU to control the LEDs RGB values and
 brightness. This project's operating principles can be applied to bigger lighting schemes but this project
 is contained to one PCB.
